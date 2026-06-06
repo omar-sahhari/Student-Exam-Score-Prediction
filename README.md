@@ -123,9 +123,9 @@ These metrics measure prediction performance and model accuracy.
 
 | Name |
 |--------|
-| Omar Mohammed Sahari | 
-| Abdulelah Ali Alamri |
-| Talal Khalid Alshehri |  
+| Omar Sahhari | 
+| Abdulelah Alamri |
+| Talal  Alshehri |  
 | Abdulaziz Alzughaibi |  
 
 ---
